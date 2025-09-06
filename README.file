@@ -1,0 +1,43 @@
+
+Project Title :
+Network Status Indicator
+
+Introduction
+This is a simple web-based application that acts as a network status indicator. It uses HTML, CSS, and JavaScript to visually show whether a user is online or offline. When the user is connected to the internet, a message or icon indicates they are "online." When they lose their connection, the status changes to "offline."
+
+Features
+Real-time status updates: The application automatically detects changes in network connectivity.
+
+Visual feedback: The display updates dynamically to reflect the current status.
+
+Lightweight and easy to use: Built with standard web technologies (HTML, CSS, JavaScript).
+
+Technologies Used
+HTML: Provides the basic structure and content of the webpage.
+
+CSS: Styles the interface to be visually appealing.
+
+JavaScript: Handles the core logic for detecting network status changes.
+
+How to Use
+Clone or download this repository.
+
+Open the index.html file in your preferred web browser.
+
+The application will automatically begin monitoring your network connection.
+
+The status display on the page will change between "online" and "offline" as your connectivity changes.
+
+Code Structure
+index.html: The main HTML file containing the page structure.
+
+style.css: The CSS file for all styling.
+
+script.js: The JavaScript file that contains the network status detection logic.
+
+Contributing
+Feel free to open an issue or submit a pull request if you find a bug or have an idea for a new feature.
+
+Author
+[farhan baber]
+
